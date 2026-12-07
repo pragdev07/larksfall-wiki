@@ -33,3 +33,4 @@ Every page lists exact in-game numbers: quests, characters, creatures, dragons, 
 
 ## The game
 - [Play Larksfall](https://larksfall.vercel.app/): free, no download, works on computers, tablets and phones.
+- [Feedback form](https://tally.so/r/0VxJ9Q): report bugs, share ideas or contact the developer.
