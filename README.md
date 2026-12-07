@@ -4,15 +4,15 @@ The official guide to [Larksfall](https://larksfall.vercel.app/), a free cozy pi
 
 **Play the game:** https://larksfall.vercel.app/
 
-## Before you upload: set the wiki's web address
+## Web addresses
 
-The wiki pages use `https://larksfall-wiki.vercel.app/` as the wiki's own address. If Vercel gives your wiki a different address, replace it everywhere (VS Code: Ctrl+Shift+H, "Replace in Files"). Do not touch `https://larksfall.vercel.app/`, which is the game.
+Already set: the wiki is `https://larksfall-wiki.vercel.app/` and the game is `https://larksfall.vercel.app/`. If either changes, use VS Code's Replace in Files (Ctrl+Shift+H) across every file.
 
 ## Upload to GitHub, then Vercel
 
 1. Unzip, open the folder, select every file inside it and drag them into the repository (Add file > Upload files), then Commit changes. `index.html` must be at the top level, not inside a folder.
 2. In Vercel: Add New > Project, import this repository, Framework Preset "Other", press Deploy.
-3. After it is live, submit `https://YOUR-WIKI-ADDRESS/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+3. After it is live, submit `https://larksfall-wiki.vercel.app/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 
 ## What is in this folder
 
