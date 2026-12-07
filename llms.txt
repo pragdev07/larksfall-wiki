@@ -1,0 +1,35 @@
+# Larksfall Wiki
+
+> The official guide to Larksfall, a free cozy pixel-art witch life game played in the web browser. Play the game at https://larksfall.vercel.app/
+
+Every page lists exact in-game numbers: quests, characters, creatures, dragons, recipes, fish, festivals, prices and skills.
+
+## Pages
+- [Larksfall Wiki: Complete Guide to the Cosy Witch Game](https://larksfall-wiki.vercel.app/): The complete Larksfall wiki: every quest, character, creature, dragon, recipe, fish, festival and secret in the cosy witch life game, with exact in-game numbers.
+- [Larksfall Beginner Guide: Getting Started](https://larksfall-wiki.vercel.app/getting-started.html): Larksfall beginner guide: how to create your witch, the 12 tutorial steps, how witch levels work, and the habits that make the first days easy.
+- [Larksfall Controls: Keyboard and Touch](https://larksfall-wiki.vercel.app/controls.html): Every Larksfall control: keyboard shortcuts for moving, farming, quests, dragons, decorating and photo mode, plus touch controls and settings.
+- [Larksfall Walkthrough: All 14 Main Story Quests](https://larksfall-wiki.vercel.app/main-story.html): Full Larksfall walkthrough: all 14 main story quests in order, from Roots of Magic to Keeper of Larksfall, with every step and reward.
+- [Larksfall Side Quests: All 16 and What They Unlock](https://larksfall-wiki.vercel.app/side-quests.html): All 16 Larksfall side quests with who gives them, requirements, steps and rewards, plus exactly which quest opens each area of the map.
+- [Larksfall FAQ: Quick Answers](https://larksfall-wiki.vercel.app/faq.html): Quick answers to the most common Larksfall questions: dragons, quests, unlocking areas, fishing, taming, gifts, festivals and more.
+- [Larksfall Barn Creatures and Gene Magic](https://larksfall-wiki.vercel.app/barn-genetics.html): Larksfall barn creatures: hatching wild eggs, what each element produces, genes and traits, breeding, and the Gene Table spells Mutate, Flip, Fortify and Splice.
+- [Larksfall Battle and Taming Guide](https://larksfall-wiki.vercel.app/battles-taming.html): How Larksfall battles work: commands, the six types and their strengths, every spell, how Trust and Escape work for taming, damage formulas and battle rewards.
+- [Larksfall Bosses: All 8 Guardians and Drops](https://larksfall-wiki.vercel.app/bosses.html): All 8 Larksfall bosses, from the Thorn Queen to the Crystal Sovereign: where they appear, HP, type, gear drops and how to beat or tame them.
+- [Larksfall Characters and Gift Guide](https://larksfall-wiki.vercel.app/characters.html): Every Larksfall character: Luna, Vlad, Fenrir, Marco, Rosie, Ignis, Granny Hexwood and the townsfolk, with where to find them and the gifts they love and hate.
+- [Larksfall Cooking: All 17 Recipes and Buffs](https://larksfall-wiki.vercel.app/cooking.html): All 17 Larksfall cooking recipes with ingredients, buffs, durations and unlock requirements, plus kitchen guests and how dinner parties work.
+- [Larksfall Creatures: All 40 in the Codex](https://larksfall-wiki.vercel.app/creatures.html): All 40 Larksfall creatures by region with type, HP, attack, speed and rarity, how the Codex works, and how to tame Whisperwood familiars.
+- [Larksfall Decorating and Cosiness Guide](https://larksfall-wiki.vercel.app/decorating.html): How to decorate Granny's manor in Larksfall: the 46 decoration spots, Cosiness points and bonuses, Well Rested, and the best furniture with costs.
+- [Larksfall Dragon Guide: Hatching, Training, Riding, Breeding](https://larksfall-wiki.vercel.app/dragons.html): Larksfall dragons: where to get eggs, hatching at the Roost nest, training with Ignis, riding, genes, breeding costs and legendary Aurora and Eclipse dragons.
+- [Larksfall Farming and Greenhouse Guide](https://larksfall-wiki.vercel.app/farming.html): Larksfall farming: digging, planting, watering, growth speed by season, harvest yields, seed returns and the greenhouse plants Starpetal, Dreamlily and Emberroot.
+- [Larksfall Festivals: Dates and Activities](https://larksfall-wiki.vercel.app/festivals.html): All four Larksfall festivals (Blossom Festival, Midsummer Moon Ball, Harvest Feast, Frost Lantern Night): when they happen, every activity and its rewards.
+- [Larksfall Fishing Guide: All 18 Fish and 15 Shells](https://larksfall-wiki.vercel.app/fishing-shells.html): How fishing works in Larksfall, every fish with price, rarity, size and when it bites (night and seasonal fish), all 15 beach shells and the collection rewards.
+- [Larksfall Friendship and Gifts Guide](https://larksfall-wiki.vercel.app/friendship-gifts.html): How friendship works in Larksfall: heart levels, gift points, festival bonuses, every friendship event and its reward, and how to bond with Pip the lark.
+- [Larksfall Gear: All Wands, Hats, Robes and Charms](https://larksfall-wiki.vercel.app/gear.html): Every piece of Larksfall gear with stats, crafting costs and level requirements, boss treasures, friendship gifts, and what Pow, Ward, Vit, Mana and Luck do.
+- [Larksfall Journal: All 33 Goals and Rewards](https://larksfall-wiki.vercel.app/journal-goals.html): All 33 Larksfall journal goals (achievements) with how to complete each one and its reward, plus how photo mode works.
+- [Larksfall Map: Every Place and Treasure Chest](https://larksfall-wiki.vercel.app/places.html): Every location in Larksfall, how to reach and unlock it, all 9 treasure chests and their contents, and the small daily bonuses hidden around the map.
+- [Larksfall Potion Recipes and Alchemy Guide](https://larksfall-wiki.vercel.app/potions-alchemy.html): All Larksfall potion recipes (Healing Potion, Glow Potion, Moon Elixir), how to get bonus potions, every Alchemy Table recipe and what each tonic does.
+- [Larksfall Seasons, Days and Weather](https://larksfall-wiki.vercel.app/seasons-weather.html): How time works in Larksfall: day length, seasons and their effects on crops and fishing, and the chance of rain, snow, storms and fog in each season.
+- [Larksfall Shops and Prices](https://larksfall-wiki.vercel.app/shops-prices.html): Every Larksfall shop and price: Daisy's cart, Rosie's Bakery, Marco's Table, Luna's Apothecary and the Saltwick shops, plus why selling too much lowers prices.
+- [Larksfall Skills and Perks: All 29 Specialties](https://larksfall-wiki.vercel.app/skills-perks.html): Larksfall skills explained: Herbology, Potioncraft, Alchemy, Charms and Beastcraft, how levels and focus work, perk slots, and all 29 specialty perks.
+
+## The game
+- [Play Larksfall](https://larksfall.vercel.app/): free, no download, works on computers, tablets and phones.
